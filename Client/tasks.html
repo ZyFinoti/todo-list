@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Tarefas - ToDo List</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body onload="checkLogin(); loadTasks();">
+
+<div class="container">
+    <h1>Minhas Tarefas</h1>
+
+    
+
+    <!-- FORM NOVA TAREFA -->
+    <form onsubmit="createTask(event)" class="task-form">
+        <input id="taskTitle" type="text" placeholder="Título da tarefa" required>
+        <textarea id="taskDescription" placeholder="Descrição (opcional)"></textarea>
+        <button type="submit">Adicionar Tarefa</button>
+    </form>
+     <!-- BOTÃO DE LOGOUT -->
+    <button class="logout-btn" onclick="logout()">Sair</button>
+
+    <h2>Lista de Tarefas</h2>
+    <ul id="taskList" class="task-list"></ul>
+</div>
+
+<script src="scripts.js"></script>
+</body>
+</html>

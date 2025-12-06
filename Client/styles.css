@@ -1,0 +1,131 @@
+/* ----- RESET ----- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #0d1117; /* fundo estilo GitHub Dark */
+    color: #c9d1d9;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* ----- CONTAINER CENTRAL ----- */
+.container {
+    background: #161b22; 
+    width: 100%;
+    max-width: 480px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 14px rgba(0,0,0,0.4);
+    border: 1px solid #30363d;
+}
+
+/* ----- TÍTULOS ----- */
+h1, h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #f0f6fc;
+}
+
+/* ----- INPUTS ----- */
+input, button, textarea, select {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #30363d;
+    background: #0d1117;
+    color: #c9d1d9;
+    font-size: 15px;
+}
+
+input:focus, textarea:focus {
+    border-color: #58a6ff;
+    outline: none;
+    box-shadow: 0 0 4px #58a6ff80;
+}
+
+/* ----- BOTÕES ----- */
+button {
+    background: #238636; 
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #2ea043;
+}
+
+/* ----- BOTÃO SECUNDÁRIO ----- */
+.btn-secondary {
+    background: #30363d;
+}
+
+.btn-secondary:hover {
+    background: #3d444d;
+}
+
+/* ----- ÁREA DE NOVA TAREFA ----- */
+.new-task {
+    background: #161b22;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #30363d;
+    margin-bottom: 25px;
+}
+
+/* ----- LISTA DE TAREFAS ----- */
+.task-list {
+    list-style: none;
+}
+
+.task-item {
+    background: #0d1117;
+    padding: 18px;
+    border-radius: 10px;
+    border: 1px solid #30363d;
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* ----- TÍTULO DA TAREFA ----- */
+.task-title {
+    font-size: 17px;
+    font-weight: bold;
+    color: #f0f6fc;
+}
+
+/* ----- BOTÕES DA TAREFA ----- */
+.task-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.task-buttons button {
+    flex: 1;
+}
+
+/* ----- LINKS (login/register) ----- */
+a {
+    color: #58a6ff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 14px;
+}
